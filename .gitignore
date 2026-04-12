@@ -1,0 +1,23 @@
+# NDK
+obj/
+
+# Gradle outputs
+.gradle/
+build/
+*/build/
+
+# IDE generated files
+.idea/
+*.iml
+
+# Local dependencies
+local.properties
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Other
+captures/
+.externalNativeBuild/
+.cxx/
